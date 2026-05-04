@@ -1,0 +1,5 @@
+.venv/
+.env
+pets.db
+__pycache__/
+*.log
